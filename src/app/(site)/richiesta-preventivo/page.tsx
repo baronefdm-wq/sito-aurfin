@@ -27,7 +27,7 @@ export default async function QuotePage() {
           </h1>
           <p className="mt-4 text-lg leading-relaxed text-slate">
             Indica la tua esigenza e, se li hai a portata di mano, allega i documenti: il consulente potrà valutare la
-            tua situazione più rapidamente. Non ti chiediamo coordinate bancarie.
+            tua situazione più rapidamente.
           </p>
         </div>
         <div className="mt-10">

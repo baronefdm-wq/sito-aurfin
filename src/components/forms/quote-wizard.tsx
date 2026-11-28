@@ -551,7 +551,7 @@ export function QuoteWizard({ uploadsEnabled }: { uploadsEnabled: boolean }) {
                       <span>
                         Formati PDF, JPG o PNG, fino a 10 MB per file. I file vengono trasmessi solo quando invii la
                         richiesta, sono conservati in un archivio privato e possono essere consultati solo dal personale
-                        autorizzato. Non inviare coordinate bancarie. Nelle buste paga puoi oscurare le voci che non servono
+                        autorizzato. Allega solo i documenti indicati qui sopra. Nelle buste paga puoi oscurare le voci che non servono
                         alla richiesta, come eventuali trattenute sindacali.
                       </span>
                     </p>
@@ -651,13 +651,15 @@ export function QuoteWizard({ uploadsEnabled }: { uploadsEnabled: boolean }) {
             ) : (
               <span className="hidden sm:block" />
             )}
+            {/* Chiavi diverse: React non deve riusare lo stesso pulsante, altrimenti il clic su «Continua»
+                dell'ultimo passaggio arriva al pulsante di invio e prova a inviare il modulo. */}
             {step < quoteSteps.length - 1 ? (
-              <Button type="button" size="lg" onClick={next}>
+              <Button key="continua" type="button" size="lg" onClick={next}>
                 Continua
                 <ArrowRight aria-hidden />
               </Button>
             ) : (
-              <Button type="submit" size="lg" disabled={submitting} aria-disabled={submitting}>
+              <Button key="invia" type="submit" size="lg" disabled={submitting} aria-disabled={submitting}>
                 {submitting ? (
                   <>
                     <Loader2 aria-hidden className="animate-spin" />

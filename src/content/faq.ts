@@ -39,7 +39,7 @@ const documentFaqs: FaqItem[] = [
     id: "d-quando",
     question: "Quando devo inviare i documenti?",
     answer: [
-      "Quando preferisci. Puoi allegarli già alla richiesta di preventivo, così il consulente può valutare la tua situazione più rapidamente, oppure caricarli in un secondo momento dall'area riservata. Non è obbligatorio inviarli subito e non ti chiediamo coordinate bancarie.",
+      "Quando preferisci. Puoi allegarli già alla richiesta di preventivo, così il consulente può valutare la tua situazione più rapidamente, oppure caricarli in un secondo momento dall'area riservata. Non è obbligatorio inviarli subito.",
     ],
   },
   {
