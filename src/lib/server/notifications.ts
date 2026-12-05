@@ -6,7 +6,7 @@ import { CALL_MINUTES, formatAppointment, romeDate } from "@/lib/scheduling";
 import { db, newId, saveAppointment, saveNotification, type Appointment, type NotificationLog, type RequestRecord } from "@/lib/server/store";
 
 /**
- * Notifiche interne al personale AURFIN per gli eventi del sito.
+ * Notifiche interne al personale Aurora Finance per gli eventi del sito.
  *
  * Canali (si attivano solo se configurati in .env.local, mai nel codice):
  *  - Email via SMTP: NOTIFY_EMAIL_TO, SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS, SMTP_FROM.
@@ -172,7 +172,7 @@ export async function syncAppointmentToCalendar(r: RequestRecord, appt: Appointm
   saveAppointment(appt);
   const method = action === "annulla" ? "CANCEL" : "REQUEST";
   const link = teamUrl(`/team/planner?settimana=${romeDate(appt.startsAt)}&appuntamento=${appt.id}`);
-  const summary = `Telefonata AURFIN: ${r.contact.fullName}`;
+  const summary = `Telefonata Aurora Finance: ${r.contact.fullName}`;
   const description = `Richiesta ${r.reference}\nApri nello spazio team: ${link}`;
   const content = buildInvite({
     appointmentId: appt.id,
@@ -201,8 +201,8 @@ async function sendEmail(e: NotifyEvent) {
     log({ ...base, recipient: "—", status: "non-configurata", detail: "Email non configurata (NOTIFY_EMAIL_TO, SMTP_*)." });
     return;
   }
-  const subject = `[AURFIN] ${e.title}${e.reference ? ` – ${e.reference}` : ""}`;
-  const text = [...e.lines, "", `Apri nello spazio team: ${link(e)}`, "", "Notifica automatica del sito AURFIN."].join("\n");
+  const subject = `[Aurora Finance] ${e.title}${e.reference ? ` – ${e.reference}` : ""}`;
+  const text = [...e.lines, "", `Apri nello spazio team: ${link(e)}`, "", "Notifica automatica del sito Aurora Finance."].join("\n");
   for (const to of cfg.to) {
     try {
       await sendMail(to, subject, text);

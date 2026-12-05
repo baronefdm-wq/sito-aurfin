@@ -20,15 +20,15 @@ const montserrat = Montserrat({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "AURFIN — Cessione del quinto, prestiti per delega e prestiti personali",
-    template: "%s · AURFIN",
+    default: "Aurora Finance (AURFIN) — Cessione del quinto, prestiti per delega e prestiti personali",
+    template: "%s · Aurora Finance",
   },
   description: site.description,
-  applicationName: "AURFIN",
+  applicationName: "Aurora Finance",
   openGraph: {
     type: "website",
     locale: "it_IT",
-    siteName: "AURFIN",
+    siteName: "Aurora Finance",
   },
   formatDetection: { telephone: false, email: false, address: false },
 };

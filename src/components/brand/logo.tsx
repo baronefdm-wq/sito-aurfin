@@ -1,7 +1,7 @@
 import { cn } from "@/lib/utils";
 
 /**
- * Logo AURFIN ricostruito in SVG dalla tavola di identità fornita.
+ * Logo Aurora Finance ricostruito in SVG dalla tavola di identità fornita.
  * Per sostituirlo con il file ufficiale: salvare l'SVG in /public/brand/ e
  * rendere qui un <img>, mantenendo `aria-label` e dimensioni.
  */
@@ -26,16 +26,16 @@ export function Logo({
   inverse?: boolean;
 }) {
   return (
-    <span className={cn("inline-flex items-center gap-2.5", className)} aria-label="AURFIN">
+    <span className={cn("inline-flex items-center gap-2.5", className)} aria-label="Aurora Finance">
       <LogoMark className="h-[1.6rem]" mono={inverse} />
       <span
         aria-hidden
         className={cn(
-          "font-brand text-[1.3rem] leading-none font-semibold tracking-[0.12em]",
+          "font-brand text-[1.2rem] leading-none font-semibold tracking-[0.04em] whitespace-nowrap",
           inverse ? "text-ivory" : "text-navy-900",
         )}
       >
-        AURFIN
+        Aurora Finance
       </span>
     </span>
   );

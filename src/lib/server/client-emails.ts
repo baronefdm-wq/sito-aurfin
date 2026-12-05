@@ -15,7 +15,7 @@ import type { RequestRecord } from "@/lib/server/store";
 const signature = () =>
   [
     "",
-    "AURFIN",
+    "Aurora Finance",
     site.company.legalName,
     site.company.registeredOffice,
     "",
@@ -58,7 +58,7 @@ export function emailQuoteReply(r: RequestRecord, body: string) {
   ];
   return sendClientEmail({
     to: r.contact.email,
-    subject: `Il tuo preventivo AURFIN: richiesta ${r.reference}`,
+    subject: `Il tuo preventivo Aurora Finance: richiesta ${r.reference}`,
     text: lines.join("\n"),
     event: "preventivo-cliente",
     title: "Preventivo inviato al cliente",

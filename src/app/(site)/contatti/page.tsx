@@ -9,7 +9,7 @@ import { profileHandle, site } from "@/config/site";
 
 export const metadata: Metadata = {
   title: "Contatti",
-  description: "Per informazioni scrivi ad AURFIN via email. Per un preventivo compila la richiesta online.",
+  description: "Per informazioni scrivi ad Aurora Finance via email. Per un preventivo compila la richiesta online.",
   alternates: { canonical: "/contatti" },
 };
 

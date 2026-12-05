@@ -520,7 +520,7 @@ export function QuoteWizard({ uploadsEnabled }: { uploadsEnabled: boolean }) {
                     <div className="rounded-md border border-navy-200 bg-navy-50 p-4">
                       <p className="font-medium text-navy-900">Prima di allegare: chi tratta la tua richiesta</p>
                       <p className="mt-1 text-sm leading-relaxed text-navy-900">
-                        {site.company.legalName ?? "AURFIN"} opera come agente in attività finanziaria: raccoglie i documenti per
+                        {site.company.legalName ?? "Aurora Finance"} opera come agente in attività finanziaria: raccoglie i documenti per
                         presentare la richiesta al finanziatore, che decide in autonomia. Trovi ruolo, iscrizione e diritti
                         nell&apos;{" "}
                         <Link href="/informativa-intermediario" target="_blank" className="font-medium text-teal-700 underline underline-offset-2">
@@ -628,7 +628,7 @@ export function QuoteWizard({ uploadsEnabled }: { uploadsEnabled: boolean }) {
                   <Checkbox
                     id="marketingConsent"
                     {...register("marketingConsent")}
-                    label="Acconsento a ricevere comunicazioni commerciali e informative da AURFIN."
+                    label="Acconsento a ricevere comunicazioni commerciali e informative da Aurora Finance."
                     description="Facoltativo. Il consenso non influisce sulla gestione della richiesta e puoi revocarlo in qualsiasi momento."
                   />
                 </div>

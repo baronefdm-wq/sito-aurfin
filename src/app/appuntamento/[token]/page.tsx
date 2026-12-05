@@ -43,7 +43,7 @@ export default async function BookingLinkPage({ params }: PageProps<"/appuntamen
                     e ti aiutiamo.
                   </>
                 ) : (
-                  "Rispondi all'email che hai ricevuto da AURFIN e ti aiutiamo."
+                  "Rispondi all'email che hai ricevuto da Aurora Finance e ti aiutiamo."
                 )}
               </p>
             </>

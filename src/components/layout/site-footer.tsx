@@ -68,7 +68,7 @@ export function SiteFooter() {
           <div className="grid grid-cols-2 gap-10 sm:grid-cols-3">
             <FooterList title="Soluzioni" items={solutions} />
             <FooterList
-              title="AURFIN"
+              title="Aurora Finance"
               items={[...mainNav, { href: "/richiesta-preventivo", label: "Richiedi un preventivo" }]}
             />
             <FooterList title="Informazioni" items={legalNav} />
@@ -126,7 +126,7 @@ export function SiteFooter() {
             generale e non costituiscono offerta. Per le condizioni contrattuali ed economiche fare riferimento alla
             documentazione informativa messa a disposizione dal soggetto finanziatore.
           </p>
-          <p className="mt-6">© {year} AURFIN</p>
+          <p className="mt-6">© {year} Aurora Finance (AURFIN)</p>
         </div>
       </Container>
     </footer>

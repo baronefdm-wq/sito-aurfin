@@ -13,6 +13,8 @@ export type TeamMember = { name: string; role: string; bio?: string };
 
 export type SiteConfig = {
   name: string;
+  /** Abbreviazione del marchio. */
+  shortName: string;
   url: string;
   tagline: string;
   description: string;
@@ -51,7 +53,7 @@ export type SiteConfig = {
   };
   complaints: { email: string | null; pec: string | null; address: string | null };
   team: TeamMember[];
-  /** Impegno pubblico sui tempi, solo se AURFIN è in grado di rispettarlo (es. "Ti ricontattiamo entro un giorno lavorativo."). */
+  /** Impegno pubblico sui tempi, solo se Aurora Finance è in grado di rispettarlo (es. "Ti ricontattiamo entro un giorno lavorativo."). */
   firstResponsePromise: string | null;
   /** Mostra segnaposto e note "da validare" (bozza per la revisione interna). */
   reviewMode: boolean;
@@ -59,12 +61,13 @@ export type SiteConfig = {
 };
 
 export const site: SiteConfig = {
-  name: "AURFIN",
+  name: "Aurora Finance",
+  shortName: "AURFIN",
   // Su Render, senza indirizzo impostato, vale quello assegnato da Render al servizio.
   url: process.env.NEXT_PUBLIC_SITE_URL || process.env.RENDER_EXTERNAL_URL || "http://localhost:3000",
   tagline: "Intermediazione del credito per la persona",
   description:
-    "AURFIN accompagna chi valuta una cessione del quinto, un prestito per delega o un prestito personale: ascolta l'esigenza, chiarisce le opzioni e segue la richiesta passo dopo passo.",
+    "Aurora Finance (AURFIN) accompagna chi valuta una cessione del quinto, un prestito per delega o un prestito personale: ascolta l'esigenza, chiarisce le opzioni e segue la richiesta passo dopo passo.",
   // Fonte: visura ordinaria CCIAA Roma estratta il 02/11/2026 (stato attività: attiva, inizio attività 26/03/2026).
   company: {
     legalName: "Aurora Finance Agente in Attività Finanziaria S.r.l.",
@@ -138,7 +141,7 @@ export function getMissingSiteData(config: SiteConfig = site): MissingItem[] {
 /** Verifiche emerse dai documenti societari, da chiudere prima della pubblicazione. */
 export const publicationBlockers: string[] = [
   "Subito prima del lancio, ricontrollare sul sito OAM che l'iscrizione n. A14406 risulti ancora attiva e autorizzata ad operare.",
-  "Indicare gli intermediari mandanti per conto dei quali AURFIN opera, come richiesto per gli agenti in attività finanziaria.",
+  "Indicare gli intermediari mandanti per conto dei quali Aurora Finance opera, come richiesto per gli agenti in attività finanziaria.",
   "Verificare che info@aurfin.it riceva posta e sia letta ogni giorno lavorativo: è l'unico recapito sul sito e riceve le risposte dei clienti ai preventivi.",
 ];
 

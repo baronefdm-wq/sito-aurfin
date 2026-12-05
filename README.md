@@ -1,4 +1,4 @@
-# AURFIN — sito, area clienti e spazio team
+# Aurora Finance (AURFIN) — sito, area clienti e spazio team
 
 Web app per AURFIN (Aurora Finance Agente in Attività Finanziaria S.r.l.): sito pubblico,
 percorso di richiesta di preventivo, risposta via email con link per prenotare una telefonata,

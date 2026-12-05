@@ -124,7 +124,7 @@ export const guides: Guide[] = [
       },
       {
         type: "callout",
-        text: "Bozza da integrare con riferimenti normativi verificati e con le prassi dei finanziatori con cui AURFIN opera.",
+        text: "Bozza da integrare con riferimenti normativi verificati e con le prassi dei finanziatori con cui Aurora Finance opera.",
       },
     ],
   },

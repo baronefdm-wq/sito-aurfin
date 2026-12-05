@@ -45,7 +45,7 @@ export const cessioneDelQuinto: ProductContent = {
   lead: "Con la cessione del quinto la rata mensile viene trattenuta alla fonte, prima che lo stipendio o la pensione arrivino sul conto. Ti aiutiamo a capire se è una strada da approfondire per la tua situazione e cosa valutare prima di decidere.",
   metaTitle: "Cessione del quinto: come funziona e cosa valutare",
   metaDescription:
-    "Come funziona la cessione del quinto dello stipendio e della pensione, a chi può rivolgersi, quali aspetti valutare e quali documenti preparare. Consulenza con AURFIN.",
+    "Come funziona la cessione del quinto dello stipendio e della pensione, a chi può rivolgersi, quali aspetti valutare e quali documenti preparare. Consulenza con Aurora Finance.",
   facts: [
     { label: "Rimborso", value: "Trattenuta mensile in busta paga o sul cedolino della pensione" },
     { label: "Rata", value: "Non superiore a un quinto dello stipendio o della pensione netti" },
@@ -76,7 +76,7 @@ export const cessioneDelQuinto: ProductContent = {
           text: "Si considerano l'importo della pensione, l'ente che la eroga e l'età alla fine del piano di rimborso. Una parte minima della pensione resta comunque garantita.",
         },
       ],
-      review: "Criteri di valutazione indicativi: confermare con i finanziatori con cui AURFIN opera.",
+      review: "Criteri di valutazione indicativi: confermare con i finanziatori con cui Aurora Finance opera.",
     },
     {
       id: "funzionamento",
@@ -196,7 +196,7 @@ export const cessioneDelQuinto: ProductContent = {
     },
     {
       id: "cq-costo",
-      question: "Quanto costa la consulenza di AURFIN?",
+      question: "Quanto costa la consulenza di Aurora Finance?",
       answer: [
         "Le condizioni economiche del servizio di intermediazione, se previste, ti vengono comunicate per iscritto prima di qualsiasi impegno e sono riportate nella documentazione di trasparenza.",
       ],
@@ -359,7 +359,7 @@ export const prestitiPersonali: ProductContent = {
   lead: "Il prestito personale mette a disposizione una somma da rimborsare a rate. Prima di cercare un'offerta è utile chiarire l'esigenza, l'importo davvero necessario e una rata sostenibile: è da qui che partiamo con te.",
   metaTitle: "Prestiti personali: come funzionano e come vengono valutati",
   metaDescription:
-    "Come funziona un prestito personale, come viene valutata la richiesta e quali documenti preparare. Richiedi una consulenza con AURFIN.",
+    "Come funziona un prestito personale, come viene valutata la richiesta e quali documenti preparare. Richiedi una consulenza con Aurora Finance.",
   facts: [
     { label: "Erogazione", value: "Somma erogata in un'unica soluzione" },
     { label: "Rimborso", value: "Rate periodiche, di norma mensili, con addebito sul conto" },

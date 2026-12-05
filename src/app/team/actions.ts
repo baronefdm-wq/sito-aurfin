@@ -299,8 +299,8 @@ export async function addStaffUser(formData: FormData) {
     after(() =>
       sendAccessEmail(
         to,
-        "Il tuo accesso allo spazio team AURFIN",
-        `Sei stato aggiunto allo spazio team AURFIN. Per impostare la password apri questo link, valido per un'ora:\n${link}`,
+        "Il tuo accesso allo spazio team Aurora Finance",
+        `Sei stato aggiunto allo spazio team Aurora Finance. Per impostare la password apri questo link, valido per un'ora:\n${link}`,
         "Invito al personale",
       ).catch(() => {}),
     );

@@ -5,10 +5,10 @@ export type FaqCategory = { id: string; title: string; items: FaqItem[] };
 export const generalFaqs: FaqItem[] = [
   {
     id: "g-ruolo",
-    question: "Che cosa fa AURFIN, esattamente?",
+    question: "Che cosa fa Aurora Finance, esattamente?",
     answer: [
-      "AURFIN svolge un'attività di intermediazione del credito: ti ascolta, ti aiuta a capire le soluzioni disponibili, raccoglie la documentazione e segue la richiesta presso il soggetto finanziatore.",
-      "Non è AURFIN a concedere il finanziamento: la valutazione e la decisione finale spettano sempre al finanziatore.",
+      "Aurora Finance svolge un'attività di intermediazione del credito: ti ascolta, ti aiuta a capire le soluzioni disponibili, raccoglie la documentazione e segue la richiesta presso il soggetto finanziatore.",
+      "Non è Aurora Finance a concedere il finanziamento: la valutazione e la decisione finale spettano sempre al finanziatore.",
     ],
   },
   {

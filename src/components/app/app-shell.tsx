@@ -57,7 +57,7 @@ export function AppShell({
           <div className="flex min-w-0 items-center gap-4">
             <Link
               href={team ? "/team" : "/"}
-              aria-label={team ? "AURFIN Team, vai alla home dello spazio team" : "AURFIN, vai al sito"}
+              aria-label={team ? "Aurora Finance Team, vai alla home dello spazio team" : "Aurora Finance, vai al sito"}
               className="flex shrink-0 items-center gap-2.5"
             >
               <Logo inverse={team} />

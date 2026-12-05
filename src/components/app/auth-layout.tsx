@@ -34,7 +34,7 @@ export function AuthLayout({
           )}
         >
           <DiagonalMotif className="pointer-events-none absolute -right-24 -bottom-16 h-[30rem] text-white/[0.05]" />
-          <Link href={home} aria-label={team ? "AURFIN Team" : "AURFIN, torna al sito"} className="flex items-center gap-3">
+          <Link href={home} aria-label={team ? "Aurora Finance Team" : "Aurora Finance, torna al sito"} className="flex items-center gap-3">
             <Logo inverse />
             {team ? <TeamTag /> : null}
           </Link>
@@ -43,11 +43,11 @@ export function AuthLayout({
               ? "Richieste, pratiche, documenti e appuntamenti del team, in un unico spazio di lavoro."
               : "Segui la tua richiesta, i documenti e gli appuntamenti in un unico posto."}
           </p>
-          <p className="relative text-sm text-ivory/60">{team ? "Spazio riservato al personale AURFIN" : "Area clienti AURFIN"}</p>
+          <p className="relative text-sm text-ivory/60">{team ? "Spazio riservato al personale Aurora Finance" : "Area clienti Aurora Finance"}</p>
         </div>
         <main id="contenuto" className="flex items-center justify-center px-4 py-12 sm:px-8">
           <div className="w-full max-w-md">
-            <Link href={home} className="mb-10 inline-flex items-center gap-3 lg:hidden" aria-label={team ? "AURFIN Team" : "AURFIN, torna al sito"}>
+            <Link href={home} className="mb-10 inline-flex items-center gap-3 lg:hidden" aria-label={team ? "Aurora Finance Team" : "Aurora Finance, torna al sito"}>
               <Logo />
               {team ? <TeamTag light /> : null}
             </Link>

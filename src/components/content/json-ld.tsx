@@ -10,7 +10,8 @@ export function OrganizationJsonLd() {
   const data = {
     "@context": "https://schema.org",
     "@type": "FinancialService",
-    name: "AURFIN",
+    name: site.name,
+    alternateName: site.shortName,
     legalName: company.legalName,
     vatID: company.vatNumber,
     url: site.url,

@@ -58,7 +58,7 @@ export function getDocumentSlots(solution?: Solution | null, work?: WorkCategory
   } else if (work === "dipendente-pubblico" || work === "dipendente-privato") {
     slots.push(SLOTS.bustePaga, SLOTS.cu);
     if (salaryBacked || solution === "consiglio") slots.push(SLOTS.certificatoStipendio);
-    // Check-list AURFIN per cessione del quinto e delega dei dipendenti.
+    // Check-list Aurora Finance per cessione del quinto e delega dei dipendenti.
     if (salaryBacked) slots.push(SLOTS.estrattoInps, SLOTS.iban);
   } else {
     slots.push(SLOTS.redditi);

@@ -10,9 +10,9 @@ import { solutions } from "@/config/navigation";
 import { generalFaqs } from "@/content/faq";
 
 export const metadata: Metadata = {
-  title: { absolute: "AURFIN — Cessione del quinto, prestiti per delega e prestiti personali" },
+  title: { absolute: "Aurora Finance (AURFIN) — Cessione del quinto, prestiti per delega e prestiti personali" },
   description:
-    "AURFIN ti accompagna nella scelta di una soluzione di finanziamento: cessione del quinto, prestito per delega e prestiti personali, con un consulente che ti segue passo dopo passo.",
+    "Aurora Finance (AURFIN) ti accompagna nella scelta di una soluzione di finanziamento: cessione del quinto, prestito per delega e prestiti personali, con un consulente che ti segue passo dopo passo.",
   alternates: { canonical: "/" },
 };
 
@@ -79,7 +79,7 @@ export default function HomePage() {
               Un finanziamento si sceglie meglio quando è spiegato con chiarezza.
             </h1>
             <p className="mt-7 max-w-xl text-lg leading-relaxed text-pretty text-slate sm:text-xl">
-              AURFIN ascolta la tua esigenza, ti aiuta a capire le soluzioni possibili e segue la richiesta con te.
+              Aurora Finance ascolta la tua esigenza, ti aiuta a capire le soluzioni possibili e segue la richiesta con te.
               La valutazione e la decisione finale spettano sempre al soggetto finanziatore.
             </p>
             <div className="mt-10 flex flex-col gap-3 sm:flex-row">
@@ -231,7 +231,7 @@ export default function HomePage() {
             ))}
           </ul>
           <ReviewNote className="mt-12 border-brass/60 bg-white/5 text-ivory">
-            Impegni di servizio da confermare con AURFIN prima della pubblicazione.
+            Impegni di servizio da confermare con Aurora Finance prima della pubblicazione.
           </ReviewNote>
         </Container>
       </Section>

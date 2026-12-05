@@ -90,7 +90,7 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 border-b border-line/80 bg-paper/95 backdrop-blur-sm supports-[backdrop-filter]:bg-paper/85">
       <Container className="flex h-[4.5rem] items-center justify-between gap-6">
-        <Link href="/" className="rounded-sm" aria-label="AURFIN, torna alla home">
+        <Link href="/" className="rounded-sm" aria-label="Aurora Finance, torna alla home">
           <Logo />
         </Link>
 

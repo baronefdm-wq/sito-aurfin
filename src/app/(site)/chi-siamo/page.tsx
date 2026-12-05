@@ -8,7 +8,7 @@ import { site } from "@/config/site";
 export const metadata: Metadata = {
   title: "Chi siamo",
   description:
-    "AURFIN è un agente in attività finanziaria: accompagna le persone nella richiesta di cessione del quinto, prestito per delega e prestito personale.",
+    "Aurora Finance è un agente in attività finanziaria: accompagna le persone nella richiesta di cessione del quinto, prestito per delega e prestito personale.",
   alternates: { canonical: "/chi-siamo" },
 };
 
@@ -32,7 +32,7 @@ export default function AboutPage() {
       <PageHeader
         eyebrow="Chi siamo"
         title="Ti accompagniamo nella scelta, con chiarezza e misura"
-        lead="AURFIN opera come agente in attività finanziaria: promuove i finanziamenti degli intermediari con cui ha un mandato, ti aiuta a capirli e segue la richiesta fino alla risposta del finanziatore."
+        lead="Aurora Finance, in breve AURFIN, opera come agente in attività finanziaria: promuove i finanziamenti degli intermediari con cui ha un mandato, ti aiuta a capirli e segue la richiesta fino alla risposta del finanziatore."
         crumbs={[{ href: "/chi-siamo", label: "Chi siamo" }]}
       />
 
@@ -46,7 +46,7 @@ export default function AboutPage() {
               società finanziarie, per promuoverne e, se previsto, concluderne i contratti di finanziamento.
             </p>
             <p>
-              Concretamente, AURFIN ti ascolta, ti illustra le soluzioni dei finanziatori mandanti, raccoglie la
+              Concretamente, Aurora Finance ti ascolta, ti illustra le soluzioni dei finanziatori mandanti, raccoglie la
               documentazione e la trasmette. <strong>La valutazione della richiesta e la decisione di concedere il
               finanziamento spettano sempre al finanziatore</strong>, che fissa anche tassi e condizioni.
             </p>

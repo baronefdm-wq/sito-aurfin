@@ -6,7 +6,7 @@ import { Container, Section, SectionHeading } from "@/components/ui/primitives";
 export const metadata: Metadata = {
   title: "Come funziona",
   description:
-    "Il percorso di una richiesta con AURFIN: dalla richiesta al preventivo via email, dalla documentazione alla valutazione del finanziatore e agli aggiornamenti.",
+    "Il percorso di una richiesta con Aurora Finance: dalla richiesta al preventivo via email, dalla documentazione alla valutazione del finanziatore e agli aggiornamenti.",
   alternates: { canonical: "/come-funziona" },
 };
 
@@ -47,7 +47,7 @@ const roles = [
     does: ["Racconti la tua esigenza", "Fornisci i documenti richiesti", "Leggi la proposta e decidi se firmarla"],
   },
   {
-    who: "AURFIN",
+    who: "Aurora Finance",
     does: [
       "Ti spiega le soluzioni e i loro costi",
       "Raccoglie e controlla la documentazione",
@@ -101,7 +101,7 @@ export default function HowItWorksPage() {
             id="ruoli-titolo"
             eyebrow="Chi fa cosa"
             title="Ruoli diversi, responsabilità chiare"
-            intro="AURFIN non concede finanziamenti: ti accompagna nella richiesta. La decisione è sempre del finanziatore."
+            intro="Aurora Finance non concede finanziamenti: ti accompagna nella richiesta. La decisione è sempre del finanziatore."
           />
           <div className="mt-12 grid gap-px overflow-hidden rounded-lg border border-line bg-line sm:grid-cols-2 lg:grid-cols-4">
             {roles.map((r) => (

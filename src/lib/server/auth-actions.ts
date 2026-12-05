@@ -74,7 +74,7 @@ export async function credentialsLogin(_prev: AuthFormState, formData: FormData)
   try {
     await sendAccessEmail(
       user.email,
-      `Codice di accesso AURFIN Team: ${code}`,
+      `Codice di accesso Aurora Finance Team: ${code}`,
       `Il tuo codice di accesso allo spazio team è ${code}.\nÈ valido per 10 minuti. Se non hai richiesto tu l'accesso, cambia la password e avvisa l'amministratore.`,
       "Codice di accesso al personale",
     );
@@ -123,7 +123,7 @@ export async function requestPasswordReset(_prev: AuthFormState, formData: FormD
     after(() =>
       sendAccessEmail(
         to,
-        "Imposta la password dello spazio team AURFIN",
+        "Imposta la password dello spazio team Aurora Finance",
         `Per impostare la password apri questo link, valido per un'ora:\n${link}\n\nSe non hai richiesto tu questa operazione, ignora il messaggio.`,
         "Impostazione password del personale",
       ).catch(() => {}),
@@ -166,7 +166,7 @@ export async function requestClientLink(_prev: AuthFormState, formData: FormData
     after(() =>
       sendAccessEmail(
         to,
-        "Il tuo link di accesso all'area clienti AURFIN",
+        "Il tuo link di accesso all'area clienti Aurora Finance",
         `Per entrare nell'area clienti apri questo link, valido per 30 minuti e utilizzabile una sola volta:\n${link}\n\nSe non hai richiesto tu l'accesso, ignora il messaggio.`,
         "Link di accesso al cliente",
       ).catch(() => {}),

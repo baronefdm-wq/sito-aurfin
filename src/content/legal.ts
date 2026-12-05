@@ -2,7 +2,7 @@ import { site } from "@/config/site";
 
 /**
  * Strutture delle pagine informative e legali.
- * I testi definitivi dipendono dal ruolo e dall'attività effettiva di AURFIN:
+ * I testi definitivi dipendono dal ruolo e dall'attività effettiva di Aurora Finance:
  * qui sono predisposti indice, contenuti fattuali verificabili e segnaposto.
  * Ogni pagina ha una checklist per la pubblicazione.
  */
@@ -36,7 +36,7 @@ export const legalPages: Record<string, LegalPage> = {
   privacy: {
     slug: "privacy",
     title: "Informativa sul trattamento dei dati personali",
-    description: "Come AURFIN tratta i dati personali di chi visita il sito e invia richieste.",
+    description: "Come Aurora Finance tratta i dati personali di chi visita il sito e invia richieste.",
     intro:
       "Questa informativa descrive come vengono trattati i dati personali raccolti tramite il sito, ai sensi del Regolamento (UE) 2016/679 (GDPR).",
     sections: [
@@ -105,7 +105,7 @@ export const legalPages: Record<string, LegalPage> = {
   cookie: {
     slug: "cookie",
     title: "Informativa sui cookie",
-    description: "Quali cookie utilizza il sito AURFIN e per quali finalità.",
+    description: "Quali cookie utilizza il sito Aurora Finance e per quali finalità.",
     intro:
       "Il sito, nella configurazione attuale, utilizza solo cookie tecnici necessari al funzionamento. Non sono installati cookie di profilazione né strumenti di analisi o tracciamento di terze parti.",
     sections: [
@@ -146,15 +146,15 @@ export const legalPages: Record<string, LegalPage> = {
   trasparenza: {
     slug: "trasparenza",
     title: "Trasparenza e documenti informativi",
-    description: "Documentazione di trasparenza e informativa precontrattuale relativa all'attività di AURFIN.",
+    description: "Documentazione di trasparenza e informativa precontrattuale relativa all'attività di Aurora Finance.",
     intro:
-      "In questa pagina sono raccolti i documenti informativi relativi all'attività di AURFIN e ai prodotti dei finanziatori mandanti.",
+      "In questa pagina sono raccolti i documenti informativi relativi all'attività di Aurora Finance e ai prodotti dei finanziatori mandanti.",
     sections: [
       {
         id: "intermediario",
         title: "Informazioni sull'intermediario",
         blocks: [
-          { type: "p", text: "AURFIN svolge l'attività di agente in attività finanziaria ai sensi del Titolo VI-bis del D.Lgs. 385/1993 (Testo Unico Bancario)." },
+          { type: "p", text: "Aurora Finance svolge l'attività di agente in attività finanziaria ai sensi del Titolo VI-bis del D.Lgs. 385/1993 (Testo Unico Bancario)." },
           registrationBlock,
           { type: "placeholder", text: "Intermediari mandanti e tipologia di mandato" },
         ],
@@ -188,7 +188,7 @@ export const legalPages: Record<string, LegalPage> = {
   "informativa-intermediario": {
     slug: "informativa-intermediario",
     title: "Informativa sull'intermediario",
-    description: "Chi è AURFIN, quale ruolo svolge e come viene gestita la tua richiesta.",
+    description: "Chi è Aurora Finance, quale ruolo svolge e come viene gestita la tua richiesta.",
     intro: "Da leggere prima di allegare documenti: spiega chi riceve la tua richiesta e con quale ruolo.",
     sections: [
       {
@@ -206,18 +206,18 @@ export const legalPages: Record<string, LegalPage> = {
         title: "Iscrizione e mandanti",
         blocks: [
           registrationBlock,
-          { type: "placeholder", text: "Intermediari per conto dei quali AURFIN opera e tipo di mandato" },
+          { type: "placeholder", text: "Intermediari per conto dei quali Aurora Finance opera e tipo di mandato" },
           { type: "placeholder", text: "Eventuali compensi e costi a carico del cliente" },
         ],
       },
       {
         id: "ruolo",
-        title: "Cosa fa AURFIN e cosa fa il finanziatore",
+        title: "Cosa fa Aurora Finance e cosa fa il finanziatore",
         blocks: [
           {
             type: "ul",
             items: [
-              "AURFIN illustra le soluzioni, raccoglie i documenti e presenta la richiesta.",
+              "Aurora Finance illustra le soluzioni, raccoglie i documenti e presenta la richiesta.",
               "Il finanziatore valuta la richiesta, decide se concedere il finanziamento e ne stabilisce le condizioni.",
               "Inviare una richiesta o allegare documenti non comporta alcun obbligo e non garantisce un esito.",
             ],
@@ -250,7 +250,7 @@ export const legalPages: Record<string, LegalPage> = {
   reclami: {
     slug: "reclami",
     title: "Reclami",
-    description: "Come presentare un reclamo ad AURFIN e quali strumenti di risoluzione delle controversie sono disponibili.",
+    description: "Come presentare un reclamo ad Aurora Finance e quali strumenti di risoluzione delle controversie sono disponibili.",
     intro: "Se non sei soddisfatto del servizio ricevuto puoi presentare un reclamo. Ti risponderemo entro i termini previsti.",
     sections: [
       {
@@ -279,7 +279,7 @@ export const legalPages: Record<string, LegalPage> = {
   accessibilita: {
     slug: "accessibilita",
     title: "Accessibilità",
-    description: "L'impegno di AURFIN per un sito accessibile e i canali per segnalare problemi.",
+    description: "L'impegno di Aurora Finance per un sito accessibile e i canali per segnalare problemi.",
     intro:
       "Il sito è progettato con l'obiettivo di rispettare le Linee guida WCAG 2.2 a livello AA: struttura semantica, navigazione completa da tastiera, focus visibile, contrasti adeguati, etichette dei moduli sempre visibili e rispetto della preferenza di riduzione del movimento.",
     sections: [
@@ -302,7 +302,7 @@ export const legalPages: Record<string, LegalPage> = {
   "informazioni-societarie": {
     slug: "informazioni-societarie",
     title: "Informazioni societarie",
-    description: "Dati identificativi della società che gestisce AURFIN.",
+    description: "Dati identificativi della società che gestisce Aurora Finance.",
     intro: "Dati identificativi della società, come risultano dal Registro delle Imprese.",
     sections: [
       {

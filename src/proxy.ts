@@ -35,9 +35,9 @@ function sameSecret(a: string, b: string) {
   return x.length === y.length && timingSafeEqual(x, y);
 }
 
-const DENIED_PAGE = `<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Accesso riservato · AURFIN</title>
+const DENIED_PAGE = `<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Accesso riservato · Aurora Finance</title>
 <style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#F7F5F0;color:#142D40;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;padding:24px}main{max-width:28rem}p.k{letter-spacing:.14em;text-transform:uppercase;font-size:13px;font-weight:600;color:#7a6236}h1{font-family:Georgia,serif;font-weight:500;font-size:32px;line-height:1.2;margin:.4em 0}p{color:#475569;line-height:1.6}</style></head>
-<body><main><p class="k">AURFIN</p><h1>Accesso riservato</h1><p>Questa è una versione di presentazione non pubblica. Per entrare serve il link di accesso fornito da AURFIN.</p></main></body></html>`;
+<body><main><p class="k">Aurora Finance</p><h1>Accesso riservato</h1><p>Questa è una versione di presentazione non pubblica. Per entrare serve il link di accesso fornito da Aurora Finance.</p></main></body></html>`;
 
 export function proxy(request: NextRequest) {
   const { pathname, searchParams } = request.nextUrl;

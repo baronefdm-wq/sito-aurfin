@@ -174,7 +174,7 @@ export default async function RequestDetail({ params, searchParams }: PageProps<
               </Button>
             ) : null}
             <Button asChild size="sm" variant="secondary">
-              <a href={`mailto:${r.contact.email}?subject=${encodeURIComponent(`AURFIN – Richiesta ${r.reference}`)}`}>
+              <a href={`mailto:${r.contact.email}?subject=${encodeURIComponent(`Aurora Finance – Richiesta ${r.reference}`)}`}>
                 <Mail aria-hidden /> Email
               </a>
             </Button>

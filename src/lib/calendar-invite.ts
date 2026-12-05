@@ -59,7 +59,7 @@ export function buildInvite(input: InviteInput) {
     `DTEND:${stamp(end)}`,
     `SUMMARY:${escapeText(input.summary)}`,
     `DESCRIPTION:${escapeText(input.description)}`,
-    `ORGANIZER;CN=AURFIN:mailto:${cleanAddress(input.organizer)}`,
+    `ORGANIZER;CN=Aurora Finance:mailto:${cleanAddress(input.organizer)}`,
     `ATTENDEE;CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=NEEDS-ACTION;RSVP=TRUE:mailto:${cleanAddress(input.attendee)}`,
     `STATUS:${input.method === "CANCEL" ? "CANCELLED" : "CONFIRMED"}`,
     "TRANSP:OPAQUE",

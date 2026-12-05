@@ -11,7 +11,7 @@ export default function NotFound() {
     <main id="contenuto" className="relative flex flex-1 items-center overflow-hidden bg-ivory">
       <DiagonalMotif className="pointer-events-none absolute -right-20 bottom-0 h-96 text-navy-900/[0.04]" />
       <Container className="relative py-20">
-        <Link href="/" aria-label="AURFIN, torna alla home">
+        <Link href="/" aria-label="Aurora Finance, torna alla home">
           <Logo />
         </Link>
         <p className="mt-16 font-serif text-lg text-brass-700">Errore 404</p>
